@@ -5,10 +5,13 @@ A modern, responsive, and visually appealing Coffee Shop website built using **H
 ---
 
 ## 🚀 Live Demo
-
-🔗 **Live Website:** *(Add GitHub Pages link after deployment)*
+🔗 **Live Website:** https://unnati-singh-ai.github.io/coffee-website/
 
 ---
+
+## 📂 Repository
+
+https://github.com/Unnati-singh-ai/coffee-website
 
 ## 📸 Project Preview
 
